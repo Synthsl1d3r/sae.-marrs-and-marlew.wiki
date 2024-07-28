@@ -1,0 +1,1 @@
+EMD/GMDD was a mostly chosen base for some of the MARLEW rebuilds as they were known to be reliable, and MARLEW wanted to upgrade what was the best out of the blue team on the rails, there are select rebuilds with different specs and ideal purposes and a thing for sure, some of those rebuilds will not give you up on
